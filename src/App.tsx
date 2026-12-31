@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { GamePage } from './features/game/GamePage';
 import { HomePage } from './features/home/HomePage';
+import { InstallBanner } from './features/pwa/InstallBanner';
 import { flushPendingQueue } from './features/scoring/recordsSync';
 import { SetupPage } from './features/setup/SetupPage';
 
@@ -21,6 +22,7 @@ export function App() {
 
   return (
     <BrowserRouter>
+      <InstallBanner />
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/nueva-partida" element={<SetupPage />} />

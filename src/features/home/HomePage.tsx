@@ -32,9 +32,6 @@ export function HomePage() {
     <main className="app-shell">
       <header className="stack" style={{ paddingTop: '8px' }}>
         <h1 className="page-title">Anotador de Mahjong</h1>
-        <p className="text-muted">
-          Llevá el puntaje de 4 jugadores en 4 manos, sin conexión y con cálculo asistido.
-        </p>
       </header>
 
       <section className="stack-lg" style={{ marginTop: '8px' }}>
@@ -47,13 +44,15 @@ export function HomePage() {
             <p className="text-muted">
               Jugadores: {savedGame.players.map((p) => p.name).join(', ')}
             </p>
-            <button
-              type="button"
-              className="btn btn-primary btn-lg"
-              onClick={() => navigate('/juego')}
-            >
-              Continuar Partida
-            </button>
+            {!savedGame.isFinished && (
+              <button
+                type="button"
+                className="btn btn-primary btn-lg"
+                onClick={() => navigate('/juego')}
+              >
+                Continuar Partida
+              </button>
+            )}
           </div>
         )}
 

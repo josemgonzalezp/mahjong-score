@@ -62,6 +62,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 16px;
+  background-color: #49834f;
 }
 
 h1,
@@ -268,6 +269,7 @@ button:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 12px;
+  align-items: center;
 }
 
 .stack-lg {
@@ -501,4 +503,45 @@ button:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 6px;
+}
+
+/* PWA Install Banner */
+.install-banner {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  background: var(--bg-highlight);
+  border-bottom: 2px solid var(--brand-primary);
+  box-shadow: var(--shadow-card);
+  color: var(--text-primary);
+}
+
+.install-banner-inner {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.install-banner-text {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text-primary);
+}
+
+.install-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.install-banner-btn {
+  min-height: 52px;
+  flex: 1 1 140px;
+  font-size: 18px;
 }
